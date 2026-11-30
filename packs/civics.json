@@ -1,0 +1,2263 @@
+{
+ "version": 2026113001,
+ "topics": [
+  {
+   "id": "news",
+   "emoji": "📰",
+   "el": "Επικαιρότητα",
+   "ru": "Актуальные события",
+   "en": "Current affairs"
+  },
+  {
+   "id": "history",
+   "emoji": "🕰",
+   "el": "Σύγχρονη ιστορία από το 1960",
+   "ru": "Современная история с 1960 года",
+   "en": "Modern history since 1960"
+  },
+  {
+   "id": "customs",
+   "emoji": "🏺",
+   "el": "Ήθη, έθιμα και παραδοσιακά προϊόντα",
+   "ru": "Обычаи и традиционные продукты",
+   "en": "Customs and traditional products"
+  },
+  {
+   "id": "geography",
+   "emoji": "🗺",
+   "el": "Γεωγραφία, επαρχίες και πόλεις",
+   "ru": "География, округа и города",
+   "en": "Geography, districts and cities"
+  },
+  {
+   "id": "politics",
+   "emoji": "🏛",
+   "el": "Πολίτευμα, εξουσίες, κόμματα και αξιωματούχοι",
+   "ru": "Государственный строй, власти, партии и должностные лица",
+   "en": "Political system, parties and officials"
+  },
+  {
+   "id": "economy",
+   "emoji": "📈",
+   "el": "Οικονομία και τομείς ανάπτυξης",
+   "ru": "Экономика",
+   "en": "Economy"
+  },
+  {
+   "id": "entry",
+   "emoji": "🛂",
+   "el": "Προϋποθέσεις εισόδου στη χώρα",
+   "ru": "Условия въезда в страну",
+   "en": "Conditions of entry"
+  },
+  {
+   "id": "telecom",
+   "emoji": "📡",
+   "el": "Τηλεπικοινωνίες",
+   "ru": "Связь",
+   "en": "Telecommunications"
+  },
+  {
+   "id": "climate",
+   "emoji": "🌤",
+   "el": "Καιρός και κλίμα",
+   "ru": "Погода и климат",
+   "en": "Weather and climate"
+  },
+  {
+   "id": "faith",
+   "emoji": "⛪",
+   "el": "Γλώσσες και θρησκείες",
+   "ru": "Языки и религии",
+   "en": "Languages and religions"
+  },
+  {
+   "id": "money",
+   "emoji": "💶",
+   "el": "Νόμισμα και συνάλλαγμα",
+   "ru": "Валюта и обмен",
+   "en": "Currency and exchange"
+  },
+  {
+   "id": "holidays",
+   "emoji": "📅",
+   "el": "Εργάσιμες ώρες, γιορτές και αργίες",
+   "ru": "Рабочие часы, праздники и выходные",
+   "en": "Working hours and holidays"
+  },
+  {
+   "id": "safety",
+   "emoji": "🩺",
+   "el": "Υγεία και ασφάλεια",
+   "ru": "Здоровье и безопасность",
+   "en": "Health and safety"
+  },
+  {
+   "id": "transport",
+   "emoji": "🚌",
+   "el": "Μέσα μεταφοράς",
+   "ru": "Транспорт",
+   "en": "Transport"
+  }
+ ],
+ "questions": [
+  {
+   "id": "news.1",
+   "topic": "news",
+   "q": "Πότε έγιναν οι τελευταίες βουλευτικές εκλογές στην Κύπρο;",
+   "opts": [
+    "Τον Μάιο του 2026",
+    "Τον Μάιο του 2024",
+    "Τον Φεβρουάριο του 2023",
+    "Τον Ιούνιο του 2025"
+   ],
+   "ru": "Когда прошли последние парламентские выборы на Кипре?",
+   "en": "When were the latest parliamentary elections held in Cyprus?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "news.2",
+   "topic": "news",
+   "q": "Ποιο κόμμα ήρθε πρώτο στις βουλευτικές εκλογές του 2026;",
+   "opts": [
+    "ΔΗΣΥ",
+    "ΑΚΕΛ",
+    "ΕΛΑΜ",
+    "ΔΗΚΟ"
+   ],
+   "ru": "Какая партия заняла первое место на выборах 2026 года?",
+   "en": "Which party came first in the 2026 elections?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "news.3",
+   "topic": "news",
+   "q": "Ποιο κόμμα ήρθε δεύτερο στις βουλευτικές εκλογές του 2026;",
+   "opts": [
+    "ΑΚΕΛ",
+    "ΔΗΚΟ",
+    "ΕΛΑΜ",
+    "ΔΗΠΑ"
+   ],
+   "ru": "Какая партия заняла второе место в 2026 году?",
+   "en": "Which party came second in 2026?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "news.4",
+   "topic": "news",
+   "q": "Πόσα κόμματα εκπροσωπούνται στη Βουλή μετά τις εκλογές του 2026;",
+   "opts": [
+    "Έξι",
+    "Τρία",
+    "Τέσσερα",
+    "Οκτώ"
+   ],
+   "ru": "Сколько партий прошло в парламент после выборов 2026 года?",
+   "en": "How many parties are in the House after the 2026 elections?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "news.5",
+   "topic": "news",
+   "q": "Πόσες έδρες κέρδισε ο ΔΗΣΥ το 2026;",
+   "opts": [
+    "17",
+    "15",
+    "8",
+    "24"
+   ],
+   "ru": "Сколько мест получил ДИСИ в 2026 году?",
+   "en": "How many seats did DISY win in 2026?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "news.6",
+   "topic": "news",
+   "q": "Πόσες έδρες κέρδισε το ΑΚΕΛ το 2026;",
+   "opts": [
+    "15",
+    "17",
+    "4",
+    "10"
+   ],
+   "ru": "Сколько мест получил АКЕЛ в 2026 году?",
+   "en": "How many seats did AKEL win in 2026?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "news.7",
+   "topic": "news",
+   "q": "Ποια από τα παρακάτω κόμματα μπήκαν στη Βουλή με τέσσερις έδρες το 2026;",
+   "opts": [
+    "ΑΛΜΑ και Άμεση Δημοκρατία",
+    "ΔΗΣΥ και ΑΚΕΛ",
+    "ΕΛΑΜ και ΔΗΚΟ",
+    "ΔΗΠΑ και ΕΔΕΚ"
+   ],
+   "ru": "Какие партии получили по четыре места в 2026 году?",
+   "en": "Which parties won four seats each in 2026?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "news.8",
+   "topic": "news",
+   "q": "Ποιο εξάμηνο άσκησε η Κύπρος την Προεδρία του Συμβουλίου της ΕΕ το 2026;",
+   "opts": [
+    "Το πρώτο εξάμηνο",
+    "Το δεύτερο εξάμηνο",
+    "Όλο τον χρόνο",
+    "Δεν την άσκησε"
+   ],
+   "ru": "В каком полугодии 2026 года Кипр председательствовал в Совете ЕС?",
+   "en": "In which half of 2026 did Cyprus hold the EU Council Presidency?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "news.9",
+   "topic": "news",
+   "q": "Ποια χρονιά άσκησε η Κύπρος για πρώτη φορά την Προεδρία του Συμβουλίου της ΕΕ;",
+   "opts": [
+    "Το 2012",
+    "Το 2004",
+    "Το 2008",
+    "Το 2017"
+   ],
+   "ru": "В каком году Кипр впервые председательствовал в Совете ЕС?",
+   "en": "When did Cyprus first hold the EU Council Presidency?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "news.10",
+   "topic": "news",
+   "q": "Πότε έγιναν οι τελευταίες προεδρικές εκλογές;",
+   "opts": [
+    "Το 2023",
+    "Το 2021",
+    "Το 2024",
+    "Το 2018"
+   ],
+   "ru": "Когда прошли последние президентские выборы?",
+   "en": "When were the latest presidential elections?",
+   "source": "https://news.rik.cy/el/article/2026/6/4/e-annita-demetriou-epanexelege-proedros-tes-boules/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "history.1",
+   "topic": "history",
+   "q": "Ποια χρονιά ανακηρύχθηκε η Κυπριακή Δημοκρατία;",
+   "opts": [
+    "1960",
+    "1955",
+    "1963",
+    "1974"
+   ],
+   "ru": "В каком году провозглашена Республика Кипр?",
+   "en": "In which year was the Republic of Cyprus established?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.2",
+   "topic": "history",
+   "q": "Ποια ημερομηνία γιορτάζεται η Ημέρα της Ανεξαρτησίας;",
+   "opts": [
+    "1η Οκτωβρίου",
+    "16η Αυγούστου",
+    "1η Απριλίου",
+    "25η Μαρτίου"
+   ],
+   "ru": "Когда празднуется День независимости?",
+   "en": "When is Independence Day celebrated?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.3",
+   "topic": "history",
+   "q": "Ποιος ήταν ο πρώτος Πρόεδρος της Κυπριακής Δημοκρατίας;",
+   "opts": [
+    "Ο Αρχιεπίσκοπος Μακάριος Γ΄",
+    "Ο Σπύρος Κυπριανού",
+    "Ο Γλαύκος Κληρίδης",
+    "Ο Γιώργος Βασιλείου"
+   ],
+   "ru": "Кто был первым президентом республики?",
+   "en": "Who was the first President of the Republic?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.4",
+   "topic": "history",
+   "q": "Ποιος ήταν ο πρώτος Αντιπρόεδρος της Δημοκρατίας;",
+   "opts": [
+    "Ο Φαζίλ Κουτσιούκ",
+    "Ο Ραούφ Ντενκτάς",
+    "Ο Τάσσος Παπαδόπουλος",
+    "Ο Γλαύκος Κληρίδης"
+   ],
+   "ru": "Кто был первым вице-президентом?",
+   "en": "Who was the first Vice-President?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.5",
+   "topic": "history",
+   "q": "Ποιες συμφωνίες προηγήθηκαν της ανεξαρτησίας το 1959;",
+   "opts": [
+    "Οι συμφωνίες Ζυρίχης και Λονδίνου",
+    "Η συμφωνία της Γενεύης",
+    "Η συνθήκη του Μάαστριχτ",
+    "Η συμφωνία του Κραν Μοντανά"
+   ],
+   "ru": "Какие соглашения предшествовали независимости?",
+   "en": "Which agreements preceded independence?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.6",
+   "topic": "history",
+   "q": "Ποιες είναι οι τρεις εγγυήτριες δυνάμεις της ανεξαρτησίας του 1960;",
+   "opts": [
+    "Ελλάδα, Τουρκία και Ηνωμένο Βασίλειο",
+    "Ελλάδα, Γαλλία και ΗΠΑ",
+    "Τουρκία, Ρωσία και Αίγυπτος",
+    "Ηνωμένο Βασίλειο, ΗΠΑ και Ιταλία"
+   ],
+   "ru": "Назовите три державы-гаранта 1960 года.",
+   "en": "Which were the three guarantor powers of 1960?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.7",
+   "topic": "history",
+   "q": "Πότε ξέσπασαν οι διακοινοτικές ταραχές μετά την ανεξαρτησία;",
+   "opts": [
+    "Τον Δεκέμβριο του 1963",
+    "Τον Ιούλιο του 1960",
+    "Τον Μάιο του 1968",
+    "Τον Απρίλιο του 1971"
+   ],
+   "ru": "Когда вспыхнули межобщинные столкновения?",
+   "en": "When did intercommunal violence break out?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.8",
+   "topic": "history",
+   "q": "Ποια ειρηνευτική δύναμη του ΟΗΕ βρίσκεται στην Κύπρο από το 1964;",
+   "opts": [
+    "Η ΟΥΝΦΙΚΥΠ",
+    "Η ΝΑΤΟ",
+    "Η Frontex",
+    "Η ΟΥΝΙΦΙΛ"
+   ],
+   "ru": "Какие миротворческие силы ООН находятся на Кипре с 1964 года?",
+   "en": "Which UN peacekeeping force has been in Cyprus since 1964?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.9",
+   "topic": "history",
+   "q": "Πότε έγινε το πραξικόπημα εναντίον του Προέδρου Μακαρίου;",
+   "opts": [
+    "15 Ιουλίου 1974",
+    "20 Ιουλίου 1974",
+    "14 Αυγούστου 1974",
+    "15 Νοεμβρίου 1983"
+   ],
+   "ru": "Когда произошёл переворот против президента Макариоса?",
+   "en": "When was the coup against President Makarios?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.10",
+   "topic": "history",
+   "q": "Πότε ξεκίνησε η τουρκική εισβολή;",
+   "opts": [
+    "20 Ιουλίου 1974",
+    "15 Ιουλίου 1974",
+    "1 Οκτωβρίου 1974",
+    "21 Απριλίου 1967"
+   ],
+   "ru": "Когда началось турецкое вторжение?",
+   "en": "When did the Turkish invasion begin?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.11",
+   "topic": "history",
+   "q": "Ποιο περίπου ποσοστό του νησιού βρίσκεται υπό τουρκική κατοχή;",
+   "opts": [
+    "Περίπου 36-37%",
+    "Περίπου 10%",
+    "Περίπου 52%",
+    "Περίπου 70%"
+   ],
+   "ru": "Какая примерно часть острова оккупирована?",
+   "en": "Roughly what share of the island is occupied?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.12",
+   "topic": "history",
+   "q": "Τι ανακηρύχθηκε παράνομα στις 15 Νοεμβρίου 1983;",
+   "opts": [
+    "Το ψευδοκράτος στα κατεχόμενα",
+    "Η ένωση με την Ελλάδα",
+    "Οι Βρετανικές Βάσεις",
+    "Η Πράσινη Γραμμή"
+   ],
+   "ru": "Что было незаконно провозглашено 15 ноября 1983 года?",
+   "en": "What was unlawfully declared on 15 November 1983?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.13",
+   "topic": "history",
+   "q": "Ποιος διαδέχθηκε τον Μακάριο στην Προεδρία το 1977;",
+   "opts": [
+    "Ο Σπύρος Κυπριανού",
+    "Ο Γλαύκος Κληρίδης",
+    "Ο Δημήτρης Χριστόφιας",
+    "Ο Νίκος Αναστασιάδης"
+   ],
+   "ru": "Кто сменил Макариоса на посту президента?",
+   "en": "Who succeeded Makarios as President?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.14",
+   "topic": "history",
+   "q": "Ποιος ήταν Πρόεδρος όταν η Κύπρος εντάχθηκε στην ΕΕ;",
+   "opts": [
+    "Ο Τάσσος Παπαδόπουλος",
+    "Ο Γλαύκος Κληρίδης",
+    "Ο Γιώργος Βασιλείου",
+    "Ο Νίκος Αναστασιάδης"
+   ],
+   "ru": "Кто был президентом при вступлении Кипра в ЕС?",
+   "en": "Who was President when Cyprus joined the EU?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.15",
+   "topic": "history",
+   "q": "Πότε εντάχθηκε η Κύπρος στην Ευρωπαϊκή Ένωση;",
+   "opts": [
+    "1 Μαΐου 2004",
+    "1 Ιανουαρίου 2001",
+    "1 Ιανουαρίου 2008",
+    "1 Ιουλίου 2013"
+   ],
+   "ru": "Когда Кипр вступил в ЕС?",
+   "en": "When did Cyprus join the EU?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.16",
+   "topic": "history",
+   "q": "Τι αποφάσισαν οι Ελληνοκύπριοι στο δημοψήφισμα του 2004 για το Σχέδιο Ανάν;",
+   "opts": [
+    "Το απέρριψαν",
+    "Το ενέκριναν",
+    "Δεν ψήφισαν",
+    "Το ανέβαλαν"
+   ],
+   "ru": "Как проголосовали киприоты-греки по плану Аннана?",
+   "en": "How did Greek Cypriots vote on the Annan Plan?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.17",
+   "topic": "history",
+   "q": "Πότε άνοιξαν τα πρώτα οδοφράγματα;",
+   "opts": [
+    "Τον Απρίλιο του 2003",
+    "Τον Μάιο του 2004",
+    "Τον Ιανουάριο του 2008",
+    "Τον Ιούλιο του 1999"
+   ],
+   "ru": "Когда открылись первые пункты пропуска?",
+   "en": "When did the first checkpoints open?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "history.18",
+   "topic": "history",
+   "q": "Ποιος ήταν Πρόεδρος της Δημοκρατίας από το 2013 έως το 2023;",
+   "opts": [
+    "Ο Νίκος Αναστασιάδης",
+    "Ο Δημήτρης Χριστόφιας",
+    "Ο Νίκος Χριστοδουλίδης",
+    "Ο Τάσσος Παπαδόπουλος"
+   ],
+   "ru": "Кто был президентом в 2013–2023 годах?",
+   "en": "Who was President from 2013 to 2023?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "customs.1",
+   "topic": "customs",
+   "q": "Ποιο παραδοσιακό τυρί της Κύπρου είναι Προστατευόμενη Ονομασία Προέλευσης;",
+   "opts": [
+    "Το χαλλούμι",
+    "Η φέτα",
+    "Η γραβιέρα",
+    "Το κασέρι"
+   ],
+   "ru": "Какой кипрский сыр защищён по происхождению?",
+   "en": "Which Cypriot cheese has protected origin status?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.2",
+   "topic": "customs",
+   "q": "Ποιο γλυκό κρασί της Κύπρου είναι γνωστό από τον Μεσαίωνα;",
+   "opts": [
+    "Η Κουμανδαρία",
+    "Η ρετσίνα",
+    "Το τσίπουρο",
+    "Το ούζο"
+   ],
+   "ru": "Какое кипрское сладкое вино известно со Средневековья?",
+   "en": "Which Cypriot sweet wine has been famous since the Middle Ages?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.3",
+   "topic": "customs",
+   "q": "Ποιο είναι το παραδοσιακό κυπριακό απόσταγμα από σταφύλια;",
+   "opts": [
+    "Η ζιβανία",
+    "Το ουίσκι",
+    "Η βότκα",
+    "Η τεκίλα"
+   ],
+   "ru": "Какой традиционный крепкий напиток из винограда?",
+   "en": "What is the traditional Cypriot grape spirit?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.4",
+   "topic": "customs",
+   "q": "Ποιο χωριό φημίζεται για τα κεντήματά του;",
+   "opts": [
+    "Τα Λεύκαρα",
+    "Η Γεροσκήπου",
+    "Ο Όμοδος",
+    "Η Κακοπετριά"
+   ],
+   "ru": "Какая деревня славится вышивкой?",
+   "en": "Which village is famous for its lace embroidery?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.5",
+   "topic": "customs",
+   "q": "Για ποιο προϊόν φημίζεται η Γεροσκήπου;",
+   "opts": [
+    "Για τα λουκούμια",
+    "Για τα μαχαίρια",
+    "Για το αλάτι",
+    "Για το μετάξι της θάλασσας"
+   ],
+   "ru": "Чем славится Героскипу?",
+   "en": "What is Geroskipou famous for?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.6",
+   "topic": "customs",
+   "q": "Ποια πίτα φτιάχνουν παραδοσιακά το Πάσχα στην Κύπρο;",
+   "opts": [
+    "Τις φλαούνες",
+    "Τα μελομακάρονα",
+    "Τους κουραμπιέδες",
+    "Τη βασιλόπιτα"
+   ],
+   "ru": "Какую выпечку готовят на Пасху?",
+   "en": "Which pastry is traditional at Easter?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.7",
+   "topic": "customs",
+   "q": "Ποια γιορτή του νερού συνδέεται με τη θάλασσα και γιορτάζεται πενήντα μέρες μετά το Πάσχα;",
+   "opts": [
+    "Ο Κατακλυσμός",
+    "Η Αποκριά",
+    "Τα Φώτα",
+    "Ο Δεκαπενταύγουστος"
+   ],
+   "ru": "Какой праздник воды отмечают через 50 дней после Пасхи?",
+   "en": "Which water festival falls fifty days after Easter?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.8",
+   "topic": "customs",
+   "q": "Σε ποια πόλη γίνεται το πιο γνωστό καρναβάλι της Κύπρου;",
+   "opts": [
+    "Στη Λεμεσό",
+    "Στη Λευκωσία",
+    "Στην Πάφο",
+    "Στην Κερύνεια"
+   ],
+   "ru": "В каком городе самый известный карнавал?",
+   "en": "Which city hosts the best-known carnival?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.9",
+   "topic": "customs",
+   "q": "Σε ποια πόλη διοργανώνεται κάθε χρόνο η Γιορτή του Κρασιού;",
+   "opts": [
+    "Στη Λεμεσό",
+    "Στη Λάρνακα",
+    "Στην Αμμόχωστο",
+    "Στη Λευκωσία"
+   ],
+   "ru": "В каком городе проходит Праздник вина?",
+   "en": "Which city holds the annual Wine Festival?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.10",
+   "topic": "customs",
+   "q": "Πώς λέγονται τα αυτοσχέδια κυπριακά δίστιχα που τραγουδιούνται σε διαγωνισμούς;",
+   "opts": [
+    "Τσιαττιστά",
+    "Ρεμπέτικα",
+    "Μαντινάδες",
+    "Κάλαντα"
+   ],
+   "ru": "Как называются импровизированные кипрские куплеты?",
+   "en": "What are the improvised Cypriot couplets called?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.11",
+   "topic": "customs",
+   "q": "Τι είναι τα κουπέπια;",
+   "opts": [
+    "Αμπελόφυλλα γεμιστά",
+    "Γλυκά με μέλι",
+    "Ψάρια στα κάρβουνα",
+    "Λουκάνικα"
+   ],
+   "ru": "Что такое купепья?",
+   "en": "What are koupepia?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "customs.12",
+   "topic": "customs",
+   "q": "Ποιο παραδοσιακό κυπριακό ψητό ψήνεται σε μεγάλη σούβλα στα κάρβουνα;",
+   "opts": [
+    "Η σούβλα",
+    "Ο μουσακάς",
+    "Το παστίτσιο",
+    "Η μακαρονάδα"
+   ],
+   "ru": "Какое традиционное блюдо жарят на вертеле?",
+   "en": "Which dish is roasted on a large skewer?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.1",
+   "topic": "geography",
+   "q": "Ποια είναι η πρωτεύουσα της Κύπρου;",
+   "opts": [
+    "Η Λευκωσία",
+    "Η Λεμεσός",
+    "Η Λάρνακα",
+    "Η Πάφος"
+   ],
+   "ru": "Какой город — столица Кипра?",
+   "en": "What is the capital of Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.2",
+   "topic": "geography",
+   "q": "Πόσες είναι οι επαρχίες της Κύπρου;",
+   "opts": [
+    "Έξι",
+    "Τέσσερις",
+    "Πέντε",
+    "Εννέα"
+   ],
+   "ru": "Сколько на Кипре округов?",
+   "en": "How many districts does Cyprus have?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.3",
+   "topic": "geography",
+   "q": "Ποια επαρχία βρίσκεται εξ ολοκλήρου υπό κατοχή;",
+   "opts": [
+    "Η Κερύνεια",
+    "Η Λεμεσός",
+    "Η Πάφος",
+    "Η Λάρνακα"
+   ],
+   "ru": "Какой округ полностью оккупирован?",
+   "en": "Which district is entirely occupied?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.4",
+   "topic": "geography",
+   "q": "Ποια είναι η ψηλότερη κορυφή της Κύπρου;",
+   "opts": [
+    "Ο Όλυμπος στο Τρόοδος",
+    "Το Κυπαρισσόβουνο",
+    "Η Μαδαρή",
+    "Το Σταυροβούνι"
+   ],
+   "ru": "Какая вершина самая высокая?",
+   "en": "What is the highest peak in Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.5",
+   "topic": "geography",
+   "q": "Ποιο είναι το περίπου υψόμετρο της κορυφής του Ολύμπου;",
+   "opts": [
+    "1.952 μέτρα",
+    "1.024 μέτρα",
+    "2.917 μέτρα",
+    "760 μέτρα"
+   ],
+   "ru": "Какова высота Олимпа?",
+   "en": "How high is Mount Olympus in Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.6",
+   "topic": "geography",
+   "q": "Πώς λέγεται η οροσειρά στα βόρεια του νησιού;",
+   "opts": [
+    "Πενταδάκτυλος",
+    "Τρόοδος",
+    "Πίνδος",
+    "Ταΰγετος"
+   ],
+   "ru": "Как называется северный горный хребет?",
+   "en": "What is the northern mountain range called?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.7",
+   "topic": "geography",
+   "q": "Πώς λέγεται η μεγάλη πεδιάδα ανάμεσα στις δύο οροσειρές;",
+   "opts": [
+    "Μεσαορία",
+    "Θεσσαλία",
+    "Ακάμας",
+    "Τηλλυρία"
+   ],
+   "ru": "Как называется большая равнина между хребтами?",
+   "en": "What is the central plain called?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.8",
+   "topic": "geography",
+   "q": "Ποια θέση έχει η Κύπρος σε μέγεθος ανάμεσα στα νησιά της Μεσογείου;",
+   "opts": [
+    "Τρίτη",
+    "Πρώτη",
+    "Δεύτερη",
+    "Πέμπτη"
+   ],
+   "ru": "Какое место по площади занимает Кипр среди островов Средиземного моря?",
+   "en": "Where does Cyprus rank by size among Mediterranean islands?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.9",
+   "topic": "geography",
+   "q": "Ποια είναι η περίπου έκταση της Κύπρου;",
+   "opts": [
+    "9.251 τ.χλμ.",
+    "3.355 τ.χλμ.",
+    "25.700 τ.χλμ.",
+    "51.000 τ.χλμ."
+   ],
+   "ru": "Какова площадь Кипра?",
+   "en": "What is the area of Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.10",
+   "topic": "geography",
+   "q": "Ποιος είναι ο μακρύτερος ποταμός της Κύπρου;",
+   "opts": [
+    "Ο Πεδιαίος",
+    "Ο Αχελώος",
+    "Ο Διάριζος",
+    "Ο Έβρος"
+   ],
+   "ru": "Какая река самая длинная?",
+   "en": "What is the longest river in Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.11",
+   "topic": "geography",
+   "q": "Ποιο είναι το μεγαλύτερο φράγμα της Κύπρου;",
+   "opts": [
+    "Το φράγμα του Κούρρη",
+    "Το φράγμα του Ασπρόκρεμμου",
+    "Το φράγμα της Γερμασόγειας",
+    "Το φράγμα του Ευρέτου"
+   ],
+   "ru": "Какая плотина самая большая?",
+   "en": "Which is the largest dam?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.12",
+   "topic": "geography",
+   "q": "Σε ποια επαρχία βρίσκεται η Πόλις Χρυσοχούς;",
+   "opts": [
+    "Στην Πάφο",
+    "Στη Λεμεσό",
+    "Στη Λάρνακα",
+    "Στη Λευκωσία"
+   ],
+   "ru": "В каком округе находится Полис Хрисохус?",
+   "en": "In which district is Polis Chrysochous?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.13",
+   "topic": "geography",
+   "q": "Ποια πόλη έχει το μεγαλύτερο εμπορικό λιμάνι της Κύπρου;",
+   "opts": [
+    "Η Λεμεσός",
+    "Η Πάφος",
+    "Η Λευκωσία",
+    "Η Αγία Νάπα"
+   ],
+   "ru": "В каком городе крупнейший торговый порт?",
+   "en": "Which city has the largest commercial port?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.14",
+   "topic": "geography",
+   "q": "Ποιες περιοχές αποτελούν τις Βρετανικές Κυρίαρχες Βάσεις;",
+   "opts": [
+    "Ακρωτήρι και Δεκέλεια",
+    "Ακάμας και Κάβο Γκρέκο",
+    "Τρόοδος και Μαχαιράς",
+    "Πρωταράς και Παραλίμνι"
+   ],
+   "ru": "Где находятся британские суверенные базы?",
+   "en": "Where are the British Sovereign Base Areas?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "geography.15",
+   "topic": "geography",
+   "q": "Ποια πόλη βρίσκεται κοντά στην αλυκή όπου έρχονται φλαμίνγκο τον χειμώνα, δίπλα στο τέμενος Χαλά Σουλτάν;",
+   "opts": [
+    "Η Λάρνακα",
+    "Η Πάφος",
+    "Η Κερύνεια",
+    "Η Μόρφου"
+   ],
+   "ru": "Рядом с каким городом соляное озеро с фламинго и мечеть Хала Султан?",
+   "en": "Which city is next to the salt lake with flamingos and Hala Sultan Tekke?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.1",
+   "topic": "politics",
+   "q": "Ποιο είναι το πολίτευμα της Κύπρου;",
+   "opts": [
+    "Προεδρική δημοκρατία",
+    "Προεδρευόμενη κοινοβουλευτική δημοκρατία",
+    "Συνταγματική μοναρχία",
+    "Ομοσπονδιακή δημοκρατία"
+   ],
+   "ru": "Какая форма правления на Кипре?",
+   "en": "What is the form of government?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.2",
+   "topic": "politics",
+   "q": "Για πόσα χρόνια εκλέγεται ο Πρόεδρος της Δημοκρατίας;",
+   "opts": [
+    "Πέντε",
+    "Τέσσερα",
+    "Έξι",
+    "Επτά"
+   ],
+   "ru": "На сколько лет избирается президент?",
+   "en": "How long is the presidential term?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.3",
+   "topic": "politics",
+   "q": "Ποιος ασκεί τη νομοθετική εξουσία;",
+   "opts": [
+    "Η Βουλή των Αντιπροσώπων",
+    "Το Υπουργικό Συμβούλιο",
+    "Το Ανώτατο Δικαστήριο",
+    "Ο Γενικός Εισαγγελέας"
+   ],
+   "ru": "Кто осуществляет законодательную власть?",
+   "en": "Who holds legislative power?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.4",
+   "topic": "politics",
+   "q": "Ποιος ασκεί την εκτελεστική εξουσία;",
+   "opts": [
+    "Ο Πρόεδρος και το Υπουργικό Συμβούλιο",
+    "Η Βουλή των Αντιπροσώπων",
+    "Τα δικαστήρια",
+    "Οι δήμαρχοι"
+   ],
+   "ru": "Кто осуществляет исполнительную власть?",
+   "en": "Who holds executive power?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.5",
+   "topic": "politics",
+   "q": "Πόσες έδρες προβλέπονται συνολικά στη Βουλή των Αντιπροσώπων;",
+   "opts": [
+    "80",
+    "56",
+    "50",
+    "100"
+   ],
+   "ru": "Сколько всего мест предусмотрено в Палате представителей?",
+   "en": "How many seats does the House have in total?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.6",
+   "topic": "politics",
+   "q": "Πόσοι βουλευτές εκλέγονται σήμερα από την ελληνοκυπριακή κοινότητα;",
+   "opts": [
+    "56",
+    "80",
+    "24",
+    "35"
+   ],
+   "ru": "Сколько депутатов избирает община киприотов-греков?",
+   "en": "How many members are elected by Greek Cypriots?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.7",
+   "topic": "politics",
+   "q": "Πόσες έδρες αναλογούν στους Τουρκοκύπριους και παραμένουν κενές;",
+   "opts": [
+    "24",
+    "3",
+    "12",
+    "56"
+   ],
+   "ru": "Сколько мест отведено киприотам-туркам и пустует?",
+   "en": "How many seats are reserved for Turkish Cypriots and vacant?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.8",
+   "topic": "politics",
+   "q": "Ποιες θρησκευτικές ομάδες έχουν εκπρόσωπο στη Βουλή χωρίς δικαίωμα ψήφου;",
+   "opts": [
+    "Αρμένιοι, Μαρωνίτες και Λατίνοι",
+    "Εβραίοι, Κόπτες και Προτεστάντες",
+    "Μόνο οι Αρμένιοι",
+    "Καθολικοί και Μουσουλμάνοι"
+   ],
+   "ru": "Какие религиозные группы имеют представителей без права голоса?",
+   "en": "Which religious groups have non-voting representatives?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.9",
+   "topic": "politics",
+   "q": "Πόσους ευρωβουλευτές εκλέγει η Κύπρος;",
+   "opts": [
+    "Έξι",
+    "Τέσσερις",
+    "Οκτώ",
+    "Δώδεκα"
+   ],
+   "ru": "Сколько депутатов Европарламента избирает Кипр?",
+   "en": "How many MEPs does Cyprus elect?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.10",
+   "topic": "politics",
+   "q": "Από ποια ηλικία μπορεί να ψηφίσει ένας Κύπριος πολίτης;",
+   "opts": [
+    "18",
+    "16",
+    "21",
+    "25"
+   ],
+   "ru": "С какого возраста можно голосовать?",
+   "en": "What is the voting age?",
+   "source": "https://www.parliament.cy/el/general-information",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "politics.11",
+   "topic": "politics",
+   "q": "Ποιος είναι σήμερα ο Πρόεδρος της Κυπριακής Δημοκρατίας;",
+   "opts": [
+    "Ο Νίκος Χριστοδουλίδης",
+    "Ο Νίκος Αναστασιάδης",
+    "Ο Στέφανος Στεφάνου",
+    "Ο Αβέρωφ Νεοφύτου"
+   ],
+   "ru": "Кто сейчас президент республики?",
+   "en": "Who is the President now?",
+   "source": "https://news.rik.cy/el/article/2026/8/5/upourgiko-sumboulio-sunedriazei-aurio-me-te-nea-sunthese-tou/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.12",
+   "topic": "politics",
+   "q": "Ποια είναι η Πρόεδρος της Βουλής των Αντιπροσώπων;",
+   "opts": [
+    "Η Αννίτα Δημητρίου",
+    "Η Ευανθία Τσολάκη",
+    "Η Αθηνά Μιχαηλίδου",
+    "Η Μαρία Παναγιώτου"
+   ],
+   "ru": "Кто возглавляет Палату представителей?",
+   "en": "Who is the President of the House?",
+   "source": "https://news.rik.cy/el/article/2026/8/5/upourgiko-sumboulio-sunedriazei-aurio-me-te-nea-sunthese-tou/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.13",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Γενικός Γραμματέας του ΑΚΕΛ;",
+   "opts": [
+    "Ο Στέφανος Στεφάνου",
+    "Ο Άντρος Κυπριανού",
+    "Ο Χρίστος Χρίστου",
+    "Ο Νικόλας Παπαδόπουλος"
+   ],
+   "ru": "Кто генсек АКЕЛ?",
+   "en": "Who leads AKEL?",
+   "source": "https://news.rik.cy/el/article/2026/8/5/upourgiko-sumboulio-sunedriazei-aurio-me-te-nea-sunthese-tou/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.14",
+   "topic": "politics",
+   "q": "Ποιος είναι ο πρόεδρος του ΔΗΚΟ;",
+   "opts": [
+    "Ο Νικόλας Παπαδόπουλος",
+    "Ο Μαρίνος Καρογιάν",
+    "Ο Στέφανος Στεφάνου",
+    "Ο Οδυσσέας Μιχαηλίδης"
+   ],
+   "ru": "Кто возглавляет ДИКО?",
+   "en": "Who leads DIKO?",
+   "source": "https://news.rik.cy/el/article/2026/8/5/upourgiko-sumboulio-sunedriazei-aurio-me-te-nea-sunthese-tou/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.15",
+   "topic": "politics",
+   "q": "Ποιος είναι ο πρόεδρος του ΕΛΑΜ;",
+   "opts": [
+    "Ο Χρίστος Χρίστου",
+    "Ο Φειδίας Παναγιώτου",
+    "Ο Νικόλας Παπαδόπουλος",
+    "Ο Μάκης Κεραυνός"
+   ],
+   "ru": "Кто возглавляет ЭЛАМ?",
+   "en": "Who leads ELAM?",
+   "source": "https://news.rik.cy/el/article/2026/8/5/upourgiko-sumboulio-sunedriazei-aurio-me-te-nea-sunthese-tou/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.16",
+   "topic": "politics",
+   "q": "Ποιος ηγείται του κόμματος ΑΛΜΑ;",
+   "opts": [
+    "Ο Οδυσσέας Μιχαηλίδης",
+    "Ο Κωνσταντίνος Κόμπος",
+    "Ο Φειδίας Παναγιώτου",
+    "Ο Στέφανος Στεφάνου"
+   ],
+   "ru": "Кто возглавляет партию АЛМА?",
+   "en": "Who leads ALMA?",
+   "source": "https://news.rik.cy/el/article/2026/8/5/upourgiko-sumboulio-sunedriazei-aurio-me-te-nea-sunthese-tou/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.17",
+   "topic": "politics",
+   "q": "Ποιος ηγείται της Άμεσης Δημοκρατίας;",
+   "opts": [
+    "Ο Φειδίας Παναγιώτου",
+    "Ο Οδυσσέας Μιχαηλίδης",
+    "Ο Χρίστος Χρίστου",
+    "Ο Χρίστος Σενέκης"
+   ],
+   "ru": "Кто возглавляет «Прямую демократию»?",
+   "en": "Who leads Direct Democracy?",
+   "source": "https://news.rik.cy/el/article/2026/8/5/upourgiko-sumboulio-sunedriazei-aurio-me-te-nea-sunthese-tou/",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.18",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Υπουργός Εξωτερικών;",
+   "opts": [
+    "Ο Κωνσταντίνος Κόμπος",
+    "Ο Κωνσταντίνος Ιωάννου",
+    "Ο Μάκης Κεραυνός",
+    "Ο Βασίλης Πάλμας"
+   ],
+   "ru": "Кто министр иностранных дел?",
+   "en": "Who is the Foreign Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.19",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Υπουργός Οικονομικών;",
+   "opts": [
+    "Ο Μάκης Κεραυνός",
+    "Ο Μιχάλης Δαμιανός",
+    "Ο Κωνσταντίνος Κόμπος",
+    "Ο Νεόφυτος Χαραλαμπίδης"
+   ],
+   "ru": "Кто министр финансов?",
+   "en": "Who is the Finance Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.20",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Υπουργός Εσωτερικών;",
+   "opts": [
+    "Ο Κωνσταντίνος Ιωάννου",
+    "Ο Κωνσταντίνος Φυτιρής",
+    "Ο Βασίλης Πάλμας",
+    "Ο Μαρίνος Μουσιούττας"
+   ],
+   "ru": "Кто министр внутренних дел?",
+   "en": "Who is the Interior Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.21",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Υπουργός Υγείας;",
+   "opts": [
+    "Ο Νεόφυτος Χαραλαμπίδης",
+    "Ο Μαρίνος Μουσιούττας",
+    "Ο Μιχάλης Δαμιανός",
+    "Ο Χρίστος Σενέκης"
+   ],
+   "ru": "Кто министр здравоохранения?",
+   "en": "Who is the Health Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.22",
+   "topic": "politics",
+   "q": "Ποια είναι η Υπουργός Παιδείας, Αθλητισμού και Νεολαίας;",
+   "opts": [
+    "Η Αθηνά Μιχαηλίδου",
+    "Η Ευανθία Τσολάκη",
+    "Η Αννίτα Δημητρίου",
+    "Η Μαρία Παναγιώτου"
+   ],
+   "ru": "Кто министр образования?",
+   "en": "Who is the Education Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.23",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Υπουργός Άμυνας;",
+   "opts": [
+    "Ο Βασίλης Πάλμας",
+    "Ο Κωνσταντίνος Φυτιρής",
+    "Ο Κωνσταντίνος Κόμπος",
+    "Ο Μάκης Κεραυνός"
+   ],
+   "ru": "Кто министр обороны?",
+   "en": "Who is the Defence Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.24",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Υπουργός Δικαιοσύνης και Δημοσίας Τάξεως;",
+   "opts": [
+    "Ο Κωνσταντίνος Φυτιρής",
+    "Ο Κωνσταντίνος Ιωάννου",
+    "Ο Μαρίνος Μουσιούττας",
+    "Ο Μιχάλης Δαμιανός"
+   ],
+   "ru": "Кто министр юстиции и общественного порядка?",
+   "en": "Who is the Minister of Justice and Public Order?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.25",
+   "topic": "politics",
+   "q": "Ποια είναι η Υπουργός Μεταφορών, Επικοινωνιών και Έργων;",
+   "opts": [
+    "Η Ευανθία Τσολάκη",
+    "Η Αθηνά Μιχαηλίδου",
+    "Η Αννίτα Δημητρίου",
+    "Η Μαρία Παναγιώτου"
+   ],
+   "ru": "Кто министр транспорта?",
+   "en": "Who is the Transport Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.26",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Υπουργός Γεωργίας, Αγροτικής Ανάπτυξης και Περιβάλλοντος;",
+   "opts": [
+    "Ο Χρίστος Σενέκης",
+    "Ο Μιχάλης Δαμιανός",
+    "Ο Βασίλης Πάλμας",
+    "Ο Νεόφυτος Χαραλαμπίδης"
+   ],
+   "ru": "Кто министр сельского хозяйства?",
+   "en": "Who is the Agriculture Minister?",
+   "source": "https://el.wikipedia.org/wiki/%CE%9A%CF%85%CE%B2%CE%AD%CF%81%CE%BD%CE%B7%CF%83%CE%B7_%CF%84%CE%B7%CF%82_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.27",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Διοικητής της Κεντρικής Τράπεζας της Κύπρου;",
+   "opts": [
+    "Ο Χριστόδουλος Πατσαλίδης",
+    "Ο Κωνσταντίνος Ηροδότου",
+    "Ο Μάκης Κεραυνός",
+    "Ο Ανδρέας Παπακωνσταντίνου"
+   ],
+   "ru": "Кто управляющий Центробанком Кипра?",
+   "en": "Who is the Governor of the Central Bank?",
+   "source": "https://www.centralbank.cy/en/the-governor/christodoulos-patsalides",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "politics.28",
+   "topic": "politics",
+   "q": "Ποιος είναι ο Γενικός Ελεγκτής της Δημοκρατίας;",
+   "opts": [
+    "Ο Ανδρέας Παπακωνσταντίνου",
+    "Ο Οδυσσέας Μιχαηλίδης",
+    "Ο Χριστόδουλος Πατσαλίδης",
+    "Ο Κωνσταντίνος Φυτιρής"
+   ],
+   "ru": "Кто генеральный аудитор республики?",
+   "en": "Who is the Auditor General?",
+   "source": "https://cyprus-mail.com/2026/07/04/cyprus-business-now-financial-literacy-unemployment-tourism-tax-agreement",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "economy.1",
+   "topic": "economy",
+   "q": "Σε ποιον τομέα στηρίζεται κυρίως η κυπριακή οικονομία;",
+   "opts": [
+    "Στις υπηρεσίες",
+    "Στη βαριά βιομηχανία",
+    "Στη γεωργία",
+    "Στην εξόρυξη άνθρακα"
+   ],
+   "ru": "На чём в основном держится экономика Кипра?",
+   "en": "What does the Cypriot economy mainly rely on?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "economy.2",
+   "topic": "economy",
+   "q": "Ποιοι είναι σημαντικοί τομείς της οικονομίας;",
+   "opts": [
+    "Τουρισμός, ναυτιλία και πληροφορική",
+    "Αυτοκινητοβιομηχανία και χάλυβας",
+    "Αλιεία φάλαινας",
+    "Εξόρυξη διαμαντιών"
+   ],
+   "ru": "Назовите важные отрасли экономики.",
+   "en": "Which are key economic sectors?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "economy.3",
+   "topic": "economy",
+   "q": "Ποιο προϊόν είναι από τις σημαντικότερες εξαγωγές τροφίμων της Κύπρου;",
+   "opts": [
+    "Το χαλλούμι",
+    "Ο καφές",
+    "Το κακάο",
+    "Το ρύζι"
+   ],
+   "ru": "Какой продукт — один из главных пищевых экспортов?",
+   "en": "Which is a leading food export?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "economy.4",
+   "topic": "economy",
+   "q": "Πώς ονομάζεται το πρώτο κοίτασμα φυσικού αερίου που ανακαλύφθηκε το 2011 στην κυπριακή ΑΟΖ;",
+   "opts": [
+    "Αφροδίτη",
+    "Ζορ",
+    "Λεβιάθαν",
+    "Πρίνος"
+   ],
+   "ru": "Как называется первое газовое месторождение в экономзоне Кипра (2011)?",
+   "en": "What was the first gas field found in the Cypriot EEZ in 2011?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "economy.5",
+   "topic": "economy",
+   "q": "Ποιο είναι το νόμισμα στο οποίο γίνονται οι συναλλαγές στην Κύπρο;",
+   "opts": [
+    "Το ευρώ",
+    "Η λίρα στερλίνα",
+    "Το δολάριο",
+    "Η τουρκική λίρα στις ελεύθερες περιοχές"
+   ],
+   "ru": "В какой валюте идут расчёты?",
+   "en": "Which currency is used?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "economy.6",
+   "topic": "economy",
+   "q": "Τι σημαίνουν τα αρχικά ΑΟΖ;",
+   "opts": [
+    "Αποκλειστική Οικονομική Ζώνη",
+    "Ανώτατος Οικονομικός Ζήλος",
+    "Αρχή Οδικών Ζημιών",
+    "Ανοικτή Οικονομική Ζώνη"
+   ],
+   "ru": "Что означает сокращение АОЗ?",
+   "en": "What does the abbreviation ΑΟΖ stand for?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "economy.7",
+   "topic": "economy",
+   "q": "Ποια οικονομική κρίση οδήγησε το 2013 σε «κούρεμα» καταθέσεων;",
+   "opts": [
+    "Η τραπεζική κρίση",
+    "Η πετρελαϊκή κρίση",
+    "Η κρίση του τουρισμού το 2020",
+    "Η ενεργειακή κρίση του 1973"
+   ],
+   "ru": "Какой кризис 2013 года привёл к списанию части вкладов?",
+   "en": "Which 2013 crisis led to a deposit haircut?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "economy.8",
+   "topic": "economy",
+   "q": "Ποιος οργανισμός είναι αρμόδιος για την προβολή του τουριστικού προϊόντος;",
+   "opts": [
+    "Το Υφυπουργείο Τουρισμού",
+    "Η Κεντρική Τράπεζα",
+    "Το ΓεΣΥ",
+    "Η Cyta"
+   ],
+   "ru": "Какое ведомство отвечает за туризм?",
+   "en": "Which body is responsible for tourism?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "entry.1",
+   "topic": "entry",
+   "q": "Με ποιο έγγραφο μπορεί να εισέλθει στην Κύπρο ένας πολίτης της ΕΕ;",
+   "opts": [
+    "Με ταυτότητα ή διαβατήριο",
+    "Μόνο με βίζα",
+    "Με άδεια οδήγησης",
+    "Χωρίς κανένα έγγραφο"
+   ],
+   "ru": "С каким документом въезжает гражданин ЕС?",
+   "en": "What document does an EU citizen need?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "entry.2",
+   "topic": "entry",
+   "q": "Τι χρειάζονται πολλοί υπήκοοι τρίτων χωρών για να εισέλθουν στην Κύπρο;",
+   "opts": [
+    "Έγκυρο διαβατήριο και θεώρηση (βίζα)",
+    "Μόνο σχολικό απολυτήριο",
+    "Κάρτα βιβλιοθήκης",
+    "Μόνο εισιτήριο"
+   ],
+   "ru": "Что нужно многим гражданам третьих стран для въезда?",
+   "en": "What do many third-country nationals need?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "entry.3",
+   "topic": "entry",
+   "q": "Ποια διεθνή αεροδρόμια είναι νόμιμα σημεία εισόδου στην Κυπριακή Δημοκρατία;",
+   "opts": [
+    "Λάρνακας και Πάφου",
+    "Τύμπου και Λάρνακας",
+    "Λεμεσού και Λευκωσίας",
+    "Μόνο της Λευκωσίας"
+   ],
+   "ru": "Какие аэропорты — законные пункты въезда?",
+   "en": "Which airports are legal points of entry?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "entry.4",
+   "topic": "entry",
+   "q": "Είναι νόμιμα σημεία εισόδου τα λιμάνια και αεροδρόμια στα κατεχόμενα;",
+   "opts": [
+    "Όχι, έχουν κηρυχθεί παράνομα",
+    "Ναι, όλα",
+    "Ναι, μόνο το καλοκαίρι",
+    "Ναι, για πολίτες της ΕΕ"
+   ],
+   "ru": "Законны ли порты и аэропорты на оккупированной территории?",
+   "en": "Are the ports and airports in the occupied areas legal entry points?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "entry.5",
+   "topic": "entry",
+   "q": "Ποια υπηρεσία εξετάζει αιτήσεις για άδειες διαμονής;",
+   "opts": [
+    "Το Τμήμα Αρχείου Πληθυσμού και Μετανάστευσης",
+    "Η Πυροσβεστική",
+    "Το Ταχυδρομείο",
+    "Η Κεντρική Τράπεζα"
+   ],
+   "ru": "Какое ведомство рассматривает виды на жительство?",
+   "en": "Which department handles residence permits?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "telecom.1",
+   "topic": "telecom",
+   "q": "Ποιος είναι ο διεθνής τηλεφωνικός κωδικός της Κύπρου;",
+   "opts": [
+    "+357",
+    "+30",
+    "+353",
+    "+372"
+   ],
+   "ru": "Какой телефонный код Кипра?",
+   "en": "What is the dialling code of Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "telecom.2",
+   "topic": "telecom",
+   "q": "Πώς λέγεται η Αρχή Τηλεπικοινωνιών Κύπρου;",
+   "opts": [
+    "Cyta",
+    "ΟΤΕ",
+    "ΡΙΚ",
+    "ΑΗΚ"
+   ],
+   "ru": "Как называется кипрская телекоммуникационная служба?",
+   "en": "What is the Cyprus Telecommunications Authority called?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "telecom.3",
+   "topic": "telecom",
+   "q": "Ποια είναι η κατάληξη των κυπριακών ιστοσελίδων;",
+   "opts": [
+    ".cy",
+    ".cp",
+    ".cu",
+    ".kp"
+   ],
+   "ru": "Какой домен у кипрских сайтов?",
+   "en": "What is the Cypriot internet domain?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "telecom.4",
+   "topic": "telecom",
+   "q": "Ποιος είναι ο δημόσιος ραδιοτηλεοπτικός οργανισμός της Κύπρου;",
+   "opts": [
+    "Το ΡΙΚ",
+    "Η ΕΡΤ",
+    "Το BBC",
+    "Η Cyta"
+   ],
+   "ru": "Как называется общественный вещатель?",
+   "en": "Who is the public broadcaster?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "telecom.5",
+   "topic": "telecom",
+   "q": "Ποιος είναι ο ευρωπαϊκός αριθμός έκτακτης ανάγκης;",
+   "opts": [
+    "112",
+    "911",
+    "100",
+    "166"
+   ],
+   "ru": "Какой европейский номер экстренной помощи?",
+   "en": "What is the European emergency number?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "telecom.6",
+   "topic": "telecom",
+   "q": "Τι σημαίνουν τα αρχικά ΚΥΠΕ;",
+   "opts": [
+    "Κυπριακό Πρακτορείο Ειδήσεων",
+    "Κυπριακή Υπηρεσία Περιβάλλοντος",
+    "Κέντρο Υγείας και Πρόνοιας",
+    "Κυπριακή Πύλη Εκπαίδευσης"
+   ],
+   "ru": "Что означает сокращение ΚΥΠΕ?",
+   "en": "What does ΚΥΠΕ stand for?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "climate.1",
+   "topic": "climate",
+   "q": "Τι κλίμα έχει η Κύπρος;",
+   "opts": [
+    "Μεσογειακό",
+    "Πολικό",
+    "Τροπικό",
+    "Ηπειρωτικό ψυχρό"
+   ],
+   "ru": "Какой климат на Кипре?",
+   "en": "What climate does Cyprus have?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "climate.2",
+   "topic": "climate",
+   "q": "Πώς είναι το καλοκαίρι στην Κύπρο;",
+   "opts": [
+    "Ζεστό και ξηρό",
+    "Δροσερό και βροχερό",
+    "Κρύο και χιονισμένο",
+    "Υγρό με καθημερινές καταιγίδες"
+   ],
+   "ru": "Какое лето на Кипре?",
+   "en": "What is summer like?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "climate.3",
+   "topic": "climate",
+   "q": "Ποια εποχή πέφτουν οι περισσότερες βροχές;",
+   "opts": [
+    "Τον χειμώνα",
+    "Το καλοκαίρι",
+    "Μόνο τον Αύγουστο",
+    "Δεν βρέχει ποτέ"
+   ],
+   "ru": "Когда выпадает больше всего дождей?",
+   "en": "When does most rain fall?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "climate.4",
+   "topic": "climate",
+   "q": "Σε ποια περιοχή χιονίζει συνήθως τον χειμώνα;",
+   "opts": [
+    "Στο Τρόοδος",
+    "Στην Αγία Νάπα",
+    "Στη Λάρνακα",
+    "Στη Λεμεσό παραλιακά"
+   ],
+   "ru": "Где обычно идёт снег зимой?",
+   "en": "Where does it usually snow?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "climate.5",
+   "topic": "climate",
+   "q": "Ποιοι είναι συνήθως οι θερμότεροι μήνες;",
+   "opts": [
+    "Ιούλιος και Αύγουστος",
+    "Μάρτιος και Απρίλιος",
+    "Οκτώβριος και Νοέμβριος",
+    "Ιανουάριος και Φεβρουάριος"
+   ],
+   "ru": "Какие месяцы самые жаркие?",
+   "en": "Which are the hottest months?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "climate.6",
+   "topic": "climate",
+   "q": "Ποιο σοβαρό πρόβλημα προκαλεί η έλλειψη βροχών;",
+   "opts": [
+    "Λειψυδρία",
+    "Πλημμύρες κάθε μέρα",
+    "Χιονοστιβάδες",
+    "Παλίρροιες"
+   ],
+   "ru": "Какую проблему вызывает нехватка дождей?",
+   "en": "What problem does lack of rain cause?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "faith.1",
+   "topic": "faith",
+   "q": "Ποιες είναι οι επίσημες γλώσσες της Κυπριακής Δημοκρατίας κατά το Σύνταγμα;",
+   "opts": [
+    "Ελληνική και τουρκική",
+    "Ελληνική και αγγλική",
+    "Μόνο ελληνική",
+    "Ελληνική, τουρκική και αρμενική"
+   ],
+   "ru": "Какие языки официальные по конституции?",
+   "en": "What are the official languages under the constitution?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "faith.2",
+   "topic": "faith",
+   "q": "Ποια ξένη γλώσσα χρησιμοποιείται ευρέως στο νησί;",
+   "opts": [
+    "Η αγγλική",
+    "Η ιαπωνική",
+    "Η σουηδική",
+    "Η πορτογαλική"
+   ],
+   "ru": "Какой иностранный язык широко используется?",
+   "en": "Which foreign language is widely used?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "faith.3",
+   "topic": "faith",
+   "q": "Ποια είναι η θρησκεία των περισσότερων Ελληνοκυπρίων;",
+   "opts": [
+    "Ο ορθόδοξος χριστιανισμός",
+    "Ο καθολικισμός",
+    "Ο προτεσταντισμός",
+    "Ο βουδισμός"
+   ],
+   "ru": "Какую веру исповедует большинство киприотов-греков?",
+   "en": "What is the religion of most Greek Cypriots?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "faith.4",
+   "topic": "faith",
+   "q": "Ποια είναι κυρίως η θρησκεία των Τουρκοκυπρίων;",
+   "opts": [
+    "Το Ισλάμ",
+    "Ο ορθόδοξος χριστιανισμός",
+    "Ο ιουδαϊσμός",
+    "Ο ινδουισμός"
+   ],
+   "ru": "Какую веру исповедуют киприоты-турки?",
+   "en": "What is the religion of most Turkish Cypriots?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "faith.5",
+   "topic": "faith",
+   "q": "Τι σημαίνει ότι η Εκκλησία της Κύπρου είναι «αυτοκέφαλη»;",
+   "opts": [
+    "Διοικείται από μόνη της",
+    "Υπάγεται στη Ρώμη",
+    "Διοικείται από το Υπουργείο Παιδείας",
+    "Υπάγεται στην Εκκλησία της Ρωσίας"
+   ],
+   "ru": "Что значит, что Церковь Кипра автокефальна?",
+   "en": "What does it mean that the Church of Cyprus is autocephalous?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "faith.6",
+   "topic": "faith",
+   "q": "Ποιος είναι ο Αρχιεπίσκοπος Κύπρου;",
+   "opts": [
+    "Ο Γεώργιος",
+    "Ο Χρυσόστομος Β΄",
+    "Ο Ιερώνυμος",
+    "Ο Βαρθολομαίος"
+   ],
+   "ru": "Кто архиепископ Кипра?",
+   "en": "Who is the Archbishop of Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30",
+   "volatile": true
+  },
+  {
+   "id": "faith.7",
+   "topic": "faith",
+   "q": "Ποιος απόστολος θεωρείται ιδρυτής της Εκκλησίας της Κύπρου;",
+   "opts": [
+    "Ο Απόστολος Βαρνάβας",
+    "Ο Απόστολος Θωμάς",
+    "Ο Απόστολος Φίλιππος",
+    "Ο Απόστολος Ματθίας"
+   ],
+   "ru": "Какой апостол считается основателем Церкви Кипра?",
+   "en": "Which apostle is regarded as founder of the Church of Cyprus?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "money.1",
+   "topic": "money",
+   "q": "Ποιο είναι το νόμισμα της Κύπρου σήμερα;",
+   "opts": [
+    "Το ευρώ",
+    "Η κυπριακή λίρα",
+    "Η δραχμή",
+    "Το φράγκο"
+   ],
+   "ru": "Какая валюта на Кипре сегодня?",
+   "en": "What is the currency today?",
+   "source": "https://www.centralbank.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "money.2",
+   "topic": "money",
+   "q": "Πότε υιοθέτησε η Κύπρος το ευρώ;",
+   "opts": [
+    "1 Ιανουαρίου 2008",
+    "1 Ιανουαρίου 2002",
+    "1 Μαΐου 2004",
+    "1 Ιανουαρίου 2013"
+   ],
+   "ru": "Когда введён евро?",
+   "en": "When was the euro adopted?",
+   "source": "https://www.centralbank.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "money.3",
+   "topic": "money",
+   "q": "Ποιο ήταν το νόμισμα πριν από το ευρώ;",
+   "opts": [
+    "Η κυπριακή λίρα",
+    "Η δραχμή",
+    "Το σελίνι της Αυστρίας",
+    "Η λιρέτα"
+   ],
+   "ru": "Какая валюта была до евро?",
+   "en": "What was used before the euro?",
+   "source": "https://www.centralbank.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "money.4",
+   "topic": "money",
+   "q": "Σε πόσα λεπτά διαιρείται το ένα ευρώ;",
+   "opts": [
+    "100",
+    "10",
+    "1000",
+    "50"
+   ],
+   "ru": "Сколько центов в евро?",
+   "en": "How many cents are in a euro?",
+   "source": "https://www.centralbank.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "money.5",
+   "topic": "money",
+   "q": "Πού μπορεί κάποιος να αλλάξει ξένο συνάλλαγμα;",
+   "opts": [
+    "Σε τράπεζες και ανταλλακτήρια",
+    "Στο νοσοκομείο",
+    "Στο δικαστήριο",
+    "Στο σχολείο"
+   ],
+   "ru": "Где можно обменять валюту?",
+   "en": "Where can currency be exchanged?",
+   "source": "https://www.centralbank.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "money.6",
+   "topic": "money",
+   "q": "Ποιος θεσμός εποπτεύει τις τράπεζες και ανήκει στο Ευρωσύστημα;",
+   "opts": [
+    "Η Κεντρική Τράπεζα της Κύπρου",
+    "Η Βουλή",
+    "Το ΡΙΚ",
+    "Η Αστυνομία"
+   ],
+   "ru": "Какое учреждение надзирает за банками?",
+   "en": "Which institution supervises banks?",
+   "source": "https://www.centralbank.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.1",
+   "topic": "holidays",
+   "q": "Ποια από τις παρακάτω ημέρες είναι δημόσια αργία στην Κύπρο;",
+   "opts": [
+    "1η Απριλίου",
+    "14η Φεβρουαρίου",
+    "31η Οκτωβρίου",
+    "8η Μαρτίου"
+   ],
+   "ru": "Какой из этих дней — официальный выходной?",
+   "en": "Which of these is a public holiday?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.2",
+   "topic": "holidays",
+   "q": "Τι τιμάται την 1η Απριλίου;",
+   "opts": [
+    "Η έναρξη του αγώνα της ΕΟΚΑ το 1955",
+    "Η ένταξη στην ΕΕ",
+    "Η υιοθέτηση του ευρώ",
+    "Η ανεξαρτησία"
+   ],
+   "ru": "Что отмечают 1 апреля?",
+   "en": "What is commemorated on 1 April?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.3",
+   "topic": "holidays",
+   "q": "Ποια αργία συμπίπτει με τον Δεκαπενταύγουστο;",
+   "opts": [
+    "Η Κοίμηση της Θεοτόκου",
+    "Τα Θεοφάνια",
+    "Η Πεντηκοστή",
+    "Του Αγίου Βασιλείου"
+   ],
+   "ru": "Какой церковный праздник 15 августа?",
+   "en": "Which feast falls on 15 August?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.4",
+   "topic": "holidays",
+   "q": "Τι γιορτάζεται στις 25 Μαρτίου;",
+   "opts": [
+    "Η Ελληνική Επανάσταση και ο Ευαγγελισμός",
+    "Η ανεξαρτησία της Κύπρου",
+    "Η Πρωτομαγιά",
+    "Τα Φώτα"
+   ],
+   "ru": "Что празднуют 25 марта?",
+   "en": "What is celebrated on 25 March?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.5",
+   "topic": "holidays",
+   "q": "Τι τιμάται στις 28 Οκτωβρίου;",
+   "opts": [
+    "Η επέτειος του «Όχι» του 1940",
+    "Η εισβολή του 1974",
+    "Η ένταξη στην ΕΕ",
+    "Η ίδρυση της ΕΟΚΑ"
+   ],
+   "ru": "Что отмечают 28 октября?",
+   "en": "What is commemorated on 28 October?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.6",
+   "topic": "holidays",
+   "q": "Ποια ημέρα αρχίζει η Σαρακοστή και είναι αργία;",
+   "opts": [
+    "Η Καθαρά Δευτέρα",
+    "Η Τσικνοπέμπτη",
+    "Η Μεγάλη Πέμπτη",
+    "Η Κυριακή των Βαΐων"
+   ],
+   "ru": "Какой выходной открывает Великий пост?",
+   "en": "Which holiday opens Lent?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.7",
+   "topic": "holidays",
+   "q": "Τι γιορτάζεται την 1η Μαΐου;",
+   "opts": [
+    "Η Εργατική Πρωτομαγιά",
+    "Η Ημέρα της Μητέρας",
+    "Η Ημέρα της Ευρώπης",
+    "Η Ημέρα της Δημοκρατίας"
+   ],
+   "ru": "Что отмечают 1 мая?",
+   "en": "What is celebrated on 1 May?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "holidays.8",
+   "topic": "holidays",
+   "q": "Ποιες μέρες είναι συνήθως εργάσιμες για τη δημόσια υπηρεσία;",
+   "opts": [
+    "Δευτέρα έως Παρασκευή",
+    "Δευτέρα έως Κυριακή",
+    "Τρίτη έως Σάββατο",
+    "Μόνο τρεις μέρες"
+   ],
+   "ru": "Какие дни обычно рабочие в госслужбе?",
+   "en": "On which days does the civil service normally work?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "safety.1",
+   "topic": "safety",
+   "q": "Πώς ονομάζεται το σύστημα υγείας της Κύπρου;",
+   "opts": [
+    "Γενικό Σύστημα Υγείας (ΓεΣΥ)",
+    "Εθνικό Σύστημα Υγείας (ΕΣΥ)",
+    "ΙΚΑ",
+    "ΕΟΠΥΥ"
+   ],
+   "ru": "Как называется система здравоохранения?",
+   "en": "What is the health system called?",
+   "source": "https://www.gesy.org.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "safety.2",
+   "topic": "safety",
+   "q": "Ποια χρονιά άρχισε να λειτουργεί το ΓεΣΥ;",
+   "opts": [
+    "2019",
+    "2004",
+    "2008",
+    "2023"
+   ],
+   "ru": "В каком году запущен ГеСИ?",
+   "en": "When did GeSY start?",
+   "source": "https://www.gesy.org.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "safety.3",
+   "topic": "safety",
+   "q": "Ποιος σας παραπέμπει συνήθως σε ειδικό γιατρό στο ΓεΣΥ;",
+   "opts": [
+    "Ο προσωπικός γιατρός",
+    "Ο φαρμακοποιός",
+    "Ο δήμαρχος",
+    "Ο εργοδότης"
+   ],
+   "ru": "Кто даёт направление к специалисту?",
+   "en": "Who refers you to a specialist?",
+   "source": "https://www.gesy.org.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "safety.4",
+   "topic": "safety",
+   "q": "Ποιον αριθμό καλούμε σε επείγουσα ανάγκη;",
+   "opts": [
+    "112 ή 199",
+    "1090 ή 1092",
+    "911",
+    "100"
+   ],
+   "ru": "Какой номер звонить в экстренном случае?",
+   "en": "Which number do you call in an emergency?",
+   "source": "https://www.gesy.org.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "safety.5",
+   "topic": "safety",
+   "q": "Είναι υποχρεωτική η ζώνη ασφαλείας;",
+   "opts": [
+    "Ναι, για όλους τους επιβαίνοντες",
+    "Μόνο στον αυτοκινητόδρομο",
+    "Μόνο τη νύχτα",
+    "Όχι"
+   ],
+   "ru": "Обязателен ли ремень безопасности?",
+   "en": "Are seat belts compulsory?",
+   "source": "https://www.gesy.org.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "safety.6",
+   "topic": "safety",
+   "q": "Επιτρέπεται η χρήση κινητού στο χέρι κατά την οδήγηση;",
+   "opts": [
+    "Όχι, απαγορεύεται",
+    "Ναι, πάντα",
+    "Ναι, μέσα στην πόλη",
+    "Ναι, για μηνύματα"
+   ],
+   "ru": "Можно ли держать телефон за рулём?",
+   "en": "May you hold a phone while driving?",
+   "source": "https://www.gesy.org.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "safety.7",
+   "topic": "safety",
+   "q": "Πού απαγορεύεται το κάπνισμα;",
+   "opts": [
+    "Σε κλειστούς δημόσιους χώρους",
+    "Πουθενά",
+    "Μόνο στις παραλίες το βράδυ",
+    "Μόνο στο σπίτι"
+   ],
+   "ru": "Где запрещено курить?",
+   "en": "Where is smoking banned?",
+   "source": "https://www.gesy.org.cy/",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "transport.1",
+   "topic": "transport",
+   "q": "Από ποια πλευρά του δρόμου οδηγούν στην Κύπρο;",
+   "opts": [
+    "Από την αριστερή",
+    "Από τη δεξιά",
+    "Από τη μέση",
+    "Αλλάζει ανά επαρχία"
+   ],
+   "ru": "По какой стороне дороги ездят на Кипре?",
+   "en": "Which side of the road do you drive on?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "transport.2",
+   "topic": "transport",
+   "q": "Ποιο είναι το ανώτατο όριο ταχύτητας στον αυτοκινητόδρομο;",
+   "opts": [
+    "100 χλμ./ώρα",
+    "80 χλμ./ώρα",
+    "130 χλμ./ώρα",
+    "150 χλμ./ώρα"
+   ],
+   "ru": "Какое ограничение на автомагистрали?",
+   "en": "What is the motorway speed limit?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "transport.3",
+   "topic": "transport",
+   "q": "Ποιο είναι συνήθως το όριο ταχύτητας σε κατοικημένη περιοχή;",
+   "opts": [
+    "50 χλμ./ώρα",
+    "90 χλμ./ώρα",
+    "100 χλμ./ώρα",
+    "120 χλμ./ώρα"
+   ],
+   "ru": "Какое обычное ограничение в населённом пункте?",
+   "en": "What is the usual urban speed limit?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "transport.4",
+   "topic": "transport",
+   "q": "Υπάρχει σιδηρόδρομος σήμερα στην Κύπρο;",
+   "opts": [
+    "Όχι",
+    "Ναι, μεταξύ όλων των πόλεων",
+    "Ναι, μόνο μετρό στη Λευκωσία",
+    "Ναι, προς το Τρόοδος"
+   ],
+   "ru": "Есть ли сегодня железная дорога?",
+   "en": "Is there a railway today?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "transport.5",
+   "topic": "transport",
+   "q": "Ποιο είναι το μεγαλύτερο αεροδρόμιο της Κυπριακής Δημοκρατίας;",
+   "opts": [
+    "Της Λάρνακας",
+    "Της Πάφου",
+    "Της Λεμεσού",
+    "Του Τροόδους"
+   ],
+   "ru": "Какой аэропорт крупнейший?",
+   "en": "Which is the largest airport?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "transport.6",
+   "topic": "transport",
+   "q": "Ποιο είναι το κύριο δημόσιο μέσο μεταφοράς στις πόλεις;",
+   "opts": [
+    "Το λεωφορείο",
+    "Το τραμ",
+    "Το μετρό",
+    "Το τρένο"
+   ],
+   "ru": "Какой основной общественный транспорт?",
+   "en": "What is the main public transport?",
+   "source": "https://www.visitcyprus.com/index.php/el/practical-info/about-cyprus",
+   "checked": "2026-11-30"
+  }
+ ]
+}
